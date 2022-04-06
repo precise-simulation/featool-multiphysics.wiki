@@ -1,6 +1,6 @@
-# FEATool Multiphysics script example for extruding a 2D solution to a 3D domain.
+# FEATool Multiphysics script example for extruding/interpolating a 2D solution to a 3D domain.
 
-Note! This will only work as is for 1st oder shape functions. For higher order shape functions interpolation order is more complicated due to degrees of freedom corresponding to cell center and edge mid points.
+Note! This will only work as is for 1st order shape functions. For higher order shape functions interpolation order is more complicated due to degrees of freedom corresponding to cell center and edge mid points.
 
 ```
 % Define and solve Poisson problem on 2x1 2D rectangle.
