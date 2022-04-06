@@ -1,6 +1,6 @@
 Welcome to the FEATool Multiphysics wiki!
 
-Please join the User Community and Discussion Forum [http://forum.featool.com](http://forum.featool.com)
+Please join the User Community and Discussion Forum [http://forum.featool.com](http://forum.featool.com), documentation is also available on the web [https://www.featool.com/doc](https://www.featool.com/doc), and the software includes many [step-by-step tutorials](https://www.featool.com/showcase-models) and [script examples](https://github.com/precise-simulation/featool-multiphysics/tree/master/examples).
 
 [FEATool Multiphysics](https://www.featool.com) is a physics modeling and simulation toolbox with multi-solver simulation interfaces. In addition to supporting the built-in MATLAB multiphysics solver, and the computational fluid dynamics (CFD) solvers OpenFOAM and SU2, FEATool also includes full support for the popular open source FEA solver FEniCS.
 
