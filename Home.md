@@ -1,4 +1,4 @@
-Welcome to the featool-multiphysics wiki!
+Welcome to the FEATool Multiphysics wiki!
 
 Please join the User Community and Discussion Forum [http://forum.featool.com](http://forum.featool.com)
 
@@ -10,4 +10,4 @@ The unique multi-simulation feature of FEATool Multiphysics allows one to easily
 - Validate simulations by comparing results from different solvers
 - Use FEATool as a preprocessor and postprocessor for FEniCS, OpenFOAM and SU2
 - Learning aid for FEniCS, OpenFOAM, and SU2 by using FEATool to export model files
-- Supports reproducible MATLAB and Python simulation scripts
+- Supports reproducible MATLAB and Python (with FEniCS) simulation scripts
